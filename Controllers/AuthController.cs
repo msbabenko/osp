@@ -16,6 +16,7 @@ namespace Osp.Controllers
             _authService = authService;
         }
 
+        // Registration
         [AllowAnonymous]
         [HttpPost("register")]
         public async Task<ActionResult<string>> Register([FromBody] RegisterDto dto)
@@ -35,6 +36,7 @@ namespace Osp.Controllers
             }
         }
 
+        // Login
         [AllowAnonymous]
         [HttpPost("login")]
         public async Task<ActionResult<string>> Login([FromBody] LoginDto dto)
@@ -54,6 +56,7 @@ namespace Osp.Controllers
             }
         }
 
+        // Debugging endpoint to view user claims
         [Authorize]
         [HttpGet("debug-claims")]
         public IActionResult DebugClaims()
