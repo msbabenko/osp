@@ -1,0 +1,6 @@
+@osp_HostAddress = http://localhost:5068
+
+GET {{osp_HostAddress}}/osp/
+Accept: application/json
+
+###
